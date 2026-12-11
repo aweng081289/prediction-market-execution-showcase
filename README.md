@@ -21,6 +21,10 @@ flowchart LR
     D -->|Not visible yet| F[Keep pending; do not resubmit]
 ```
 
+## AI assistance
+
+This offline demo was created with AI assistance to illustrate the order-recovery design of my private trading bot.
+
 ## Run it
 
 Requires Python 3.10+. No packages, credentials, network access, or real orders.
